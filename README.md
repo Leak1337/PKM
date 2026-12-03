@@ -2,4 +2,6 @@
 
 ## Attribution
 
-If you have permission to reuse any contributions written by Leak1337, please credit [Leak1337](https://github.com/Leak1337) ([PKM](https://github.com/Leak1337/PKM)) in your documentation.
+**Source repository:** [Leak1337/PKM](https://github.com/Leak1337/PKM).
+
+If you have permission to reuse original contributions from this repository, link back to it in your documentation. This notice does not grant permission to reuse or redistribute any code or third-party files.
